@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Happy Birthday Nivedita</title>
+
+    <style>
+        body {
+            background: linear-gradient(135deg, #ffb3c6, #ffdde1, #ee9ca7);
+            background-size: 300% 300%;
+            animation: gradientMove 10s infinite alternate ease-in-out;
+            font-family: "Segoe UI", Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            overflow: hidden;
+        }
+
+        /* Floating Balloons */
+        .balloon {
+            position: absolute;
+            width: 50px;
+            height: 70px;
+            background: #ff6b81;
+            border-radius: 50%;
+            animation: float 6s infinite ease-in-out;
+        }
+
+        .balloon::after {
+            content: "";
+            position: absolute;
+            width: 2px;
+            height: 40px;
+            background: #333;
+            left: 50%;
+            transform: translateX(-50%);
+            top: 70px;
+        }
+
+        .b1 { left: 10%; animation-delay: 0s; background: #ff6b81; }
+        .b2 { left: 30%; animation-delay: 2s; background: #ffa502; }
+        .b3 { left: 50%; animation-delay: 4s; background: #70a1ff; }
+        .b4 { left: 70%; animation-delay: 1s; background: #7bed9f; }
+        .b5 { left: 85%; animation-delay: 3s; background: #f78fb3; }
+
+        @keyframes float {
+            0% { transform: translateY(100vh); opacity: 0; }
+            50% { opacity: 1; }
+            100% { transform: translateY(-120vh); opacity: 0; }
+        }
+
+        /* Birthday Card Box */
+        .card {
+            background: white;
+            width: 60%;
+            max-width: 700px;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 0 30px rgba(255, 0, 102, 0.4);
+            text-align: center;
+            animation: fadeIn 2s ease-in-out, glow 2s infinite alternate ease-in-out;
+            position: relative;
+            z-index: 10;
+        }
+
+        h1 {
+            color: #d63384;
+            font-size: 36px;
+            margin-bottom: 15px;
+            animation: popIn 1.5s ease-out;
+        }
+
+        .message, .wish {
+            animation: fadeSlide 2s ease;
+        }
+
+        .message {
+            font-size: 20px;
+            color: #444;
+            margin-bottom: 15px;
+        }
+
+        .wish {
+            font-size: 18px;
+            color: #555;
+            margin-bottom: 25px;
+            line-height: 1.5;
+        }
+
+        .from {
+            font-size: 18px;
+            color: #d63384;
+            font-weight: bold;
+            animation: popIn 1.8s ease-out;
+        }
+
+        /* Animation Effects */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.85); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        @keyframes popIn {
+            0% { opacity: 0; transform: scale(0.5); }
+            100% { opacity: 1; transform: scale(1); }
+        }
+
+        @keyframes fadeSlide {
+            0% { opacity: 0; transform: translateY(20px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes glow {
+            0% { box-shadow: 0 0 15px rgba(255, 0, 102, 0.3); }
+            100% { box-shadow: 0 0 35px rgba(255, 0, 140, 0.6); }
+        }
+
+        @keyframes gradientMove {
+            0% { background-position: left; }
+            100% { background-position: right; }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Floating Balloons -->
+<div class="balloon b1"></div>
+<div class="balloon b2"></div>
+<div class="balloon b3"></div>
+<div class="balloon b4"></div>
+<div class="balloon b5"></div>
+
+<!-- Card -->
+<div class="card">
+    <h1>🎉 Happy Birthday, Nivedita Kulkarni! 🎂</h1>
+
+    <p class="message">
+        Wishing you a day filled with joy, laughter,
+        and all the happiness your heart can hold.
+    </p>
+
+    <p class="wish">
+        May this year bring new opportunities, bright moments,  
+        and many wonderful memories.  
+        Keep shining and smiling always! ✨
+    </p>
+
+    <p class="from">— Best Wishes from ITSD 💐</p>
+</div>
+
+</body>
+</html>
